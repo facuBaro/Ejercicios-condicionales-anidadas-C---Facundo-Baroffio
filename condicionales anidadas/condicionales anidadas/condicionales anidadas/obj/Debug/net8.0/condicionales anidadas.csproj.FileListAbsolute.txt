@@ -1,0 +1,14 @@
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\bin\Debug\net8.0\condicionales anidadas.exe
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\bin\Debug\net8.0\condicionales anidadas.deps.json
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\bin\Debug\net8.0\condicionales anidadas.runtimeconfig.json
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\bin\Debug\net8.0\condicionales anidadas.dll
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\bin\Debug\net8.0\condicionales anidadas.pdb
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.AssemblyInfoInputs.cache
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.AssemblyInfo.cs
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.dll
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\refint\condicionales anidadas.dll
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.pdb
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\condicionales anidadas.genruntimeconfig.cache
+C:\Users\Estudiante\Desktop\condicionales anidadas\condicionales anidadas\condicionales anidadas\obj\Debug\net8.0\ref\condicionales anidadas.dll
